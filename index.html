@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta
       name="description"
-      content="AIRES Lab: Artificial Intelligence Research for Experimental Security. A socio-technical research lab empowering security studies with AI."
+      content="AIRES Lab: Artificial Intelligence Research for Experimental Security. Research on AI, human behavior, and security at Masaryk University."
     >
     <title>AIRES Lab | Artificial Intelligence Research for Experimental Security</title>
     <link rel="stylesheet" href="assets/css/styles.css">
@@ -31,6 +31,7 @@
         <a href="#news">News</a>
         <a href="#people">People</a>
         <a href="#publications">Publications</a>
+        <a href="#research-areas">Research areas</a>
         <a href="#subprojects">Subprojects</a>
         <a href="resources.html">Resources</a>
         <a href="blog.html">Blog</a>
@@ -44,13 +45,13 @@
           <p class="eyebrow">Socio-technical AI for security studies</p>
           <h1>Artificial Intelligence Research for Experimental Security</h1>
           <p class="hero-lede">
-            AIRES Lab studies how artificial intelligence can strengthen security
-            research through generative agents, computational experimentation,
-            and rigorous socio-technical analysis.
+            AIRES Lab develops and tests AI methods for security research.
+            We use simulations and empirical studies to examine how people,
+            institutions, and technical systems respond to security problems.
           </p>
           <div class="hero-actions" aria-label="Primary actions">
             <a class="button primary" href="#about">About AIRES</a>
-            <a class="button secondary" href="#contact">Get in Touch</a>
+            <a class="button secondary" href="#contact">Get in touch</a>
           </div>
         </div>
 
@@ -64,14 +65,14 @@
       <section class="section intro" id="about" aria-labelledby="intro-title">
         <div>
           <p class="eyebrow">Lab focus</p>
-          <h2 id="intro-title">Empowering security studies with artificial intelligence</h2>
+          <h2 id="intro-title">Studying security with AI</h2>
         </div>
         <p>
-          AIRES Lab develops and evaluates AI-enabled methods for studying security
-          problems where technical systems, institutions, information environments,
-          and human behavior interact. The lab is especially interested in generative
-          agents, experimental simulation, computational social science, and responsible
-          AI use in security research.
+          Security problems involve both technical systems and the people who use
+          and govern them. We study these relationships through computational social
+          science and experiments with generative AI agents. Our work asks what
+          these methods can tell us about security, how to evaluate their results,
+          and when their use is appropriate.
         </p>
       </section>
 
@@ -80,8 +81,71 @@
           <p class="eyebrow">News</p>
           <h2 id="news-title">Latest from the lab</h2>
         </div>
+        <div class="project-list">
+          <article>
+            <p class="publication-meta">Research update &middot; December 2026</p>
+            <h3>Tessaron: testing synthetic survey responses</h3>
+            <p>
+              Work on Tessaron 2.1 Lite now includes comparisons with human survey
+              data and tests across several language models. The study examines
+              response consistency and the limits of synthetic respondents.
+              Analysis is ongoing.
+            </p>
+            <a class="publication-link" href="#tessaron">About Tessaron</a>
+          </article>
+        </div>
+      </section>
+
+      <section class="section split" id="research-areas" aria-labelledby="research-areas-title">
+        <div class="section-heading">
+          <p class="eyebrow">Our work</p>
+          <h2 id="research-areas-title">Research areas</h2>
+        </div>
+        <div class="project-list">
+          <article>
+            <h3>Synthetic samples for security research</h3>
+            <p>
+              We study whether synthetic samples and fictional scenarios can help
+              researchers test study designs and practise analysis of sensitive
+              security problems. This includes assessing their usefulness and
+              privacy risks before using them in research or teaching.
+            </p>
+          </article>
+          <article>
+            <h3>Generative agents in security studies</h3>
+            <p>
+              We examine how AI agents can represent strategic behavior,
+              institutions, and information environments in simulations,
+              including scenarios in which conflict escalates.
+            </p>
+          </article>
+          <article>
+            <h3>Security datasets and computational conflict research</h3>
+            <p>
+              We use large datasets to study conflict, cybersecurity, political
+              regimes, and risk. This work also examines how AI can assist
+              empirical analysis while keeping the research reproducible.
+            </p>
+          </article>
+          <article>
+            <h3>European research collaboration</h3>
+            <p>
+              We are building a European research network for joint projects on
+              AI in security studies. Shared interests include AI governance,
+              responsible experimentation, and methods that connect social and
+              technical analysis.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="subprojects" aria-labelledby="subprojects-title">
+        <div class="section-heading">
+          <p class="eyebrow">Projects in development</p>
+          <h2 id="subprojects-title">Subprojects</h2>
+        </div>
         <div class="project-medallions">
-          <article class="project-medallion eris-card">
+          <article class="project-medallion eris-card" id="eris" aria-labelledby="eris-title">
             <div class="project-medallion-top">
               <div class="project-icon" aria-hidden="true">
                 <svg viewBox="0 0 48 48" role="img">
@@ -92,34 +156,31 @@
               </div>
               <div>
                 <p class="project-kicker">Influence simulation</p>
-                <h3>ERIS</h3>
+                <h3 id="eris-title">ERIS</h3>
                 <p class="project-subtitle">Epistemic Resilience and Influence Simulator</p>
               </div>
             </div>
             <p>
-              ERIS is an experimental AI platform for studying how people respond
-              to adaptive persuasion, manipulation, and disinformation in controlled
-              conversational scenarios.
+              ERIS is an experimental platform for studying how people respond
+              to persuasion, manipulation, and disinformation in conversations
+              with AI. It uses controlled scenarios in which the dialogue adapts
+              to the participant's responses. The format pairs a simulated
+              conversation with a debrief.
             </p>
-            <div class="project-flow" aria-label="ERIS project flow">
-              <span>Scenario</span>
-              <span>Dialogue</span>
-              <span>Debrief</span>
-            </div>
             <ul class="project-points">
-              <li>Tests source scrutiny, evidence seeking, counterargumentation, and willingness to pause under uncertainty.</li>
-              <li>Shows how conversational AI can form plausible but unreliable inferences from limited dialogue.</li>
-              <li>Designed for research, university teaching, and public engagement without using fabricated claims about real actors.</li>
+              <li>Examines how participants check sources, ask for evidence, challenge arguments, and pause when uncertain.</li>
+              <li>Explores how AI can draw plausible but unreliable conclusions from a short conversation.</li>
+              <li>Designed for research, university teaching, and public engagement. Scenarios avoid fabricated claims about real people or organizations.</li>
             </ul>
             <div class="project-tags" aria-label="ERIS uses">
               <span>Disinformation</span>
               <span>Digital literacy</span>
               <span>Security studies</span>
             </div>
-            <a class="project-more" href="resources.html#eris">Find out more here</a>
+            <a class="project-more" href="resources.html#eris">Read about ERIS</a>
           </article>
 
-          <article class="project-medallion tessaron-card">
+          <article class="project-medallion tessaron-card" id="tessaron" aria-labelledby="tessaron-title">
             <div class="project-medallion-top">
               <div class="project-icon" aria-hidden="true">
                 <svg viewBox="0 0 48 48" role="img">
@@ -132,72 +193,27 @@
               </div>
               <div>
                 <p class="project-kicker">Synthetic populations</p>
-                <h3>Tessaron</h3>
-                <p class="project-subtitle">Exploring social responses through AI-generated populations</p>
+                <h3 id="tessaron-title">Tessaron</h3>
+                <p class="project-subtitle">Synthetic respondents for social research</p>
               </div>
             </div>
             <p>
-              Tessaron explores how synthetic personas and generative agents can
-              help researchers examine possible social responses, pretest research
-              instruments, and sharpen empirical questions.
+              Tessaron studies the use of AI-generated respondents in social
+              science and security research. It explores whether synthetic
+              responses can help researchers pretest surveys, examine possible
+              social responses, and refine questions for empirical study.
             </p>
-            <div class="project-flow" aria-label="Tessaron project flow">
-              <span>Personas</span>
-              <span>Panel</span>
-              <span>Comparison</span>
-            </div>
             <ul class="project-points">
-              <li>Distinguishes plausible AI answers from credible research evidence.</li>
-              <li>Uses comparison, uncertainty, and failure analysis to test where synthetic samples may or may not be useful.</li>
-              <li>Supports social science research, public opinion work, security studies, and research-methods teaching.</li>
+              <li>Current work on Tessaron 2.1 Lite compares synthetic answers with human survey data.</li>
+              <li>Tests across language models examine how responses vary with the model and wording.</li>
+              <li>Validation is ongoing. The study distinguishes the ability to change simulated answers from evidence that they reflect human responses.</li>
             </ul>
             <div class="project-tags" aria-label="Tessaron uses">
               <span>Generative simulation</span>
               <span>Survey pretesting</span>
               <span>Methods teaching</span>
             </div>
-            <a class="project-more" href="resources.html#tessaron">Find out more here</a>
-          </article>
-        </div>
-      </section>
-
-      <section class="section split" id="subprojects" aria-labelledby="subprojects-title">
-        <div class="section-heading">
-          <p class="eyebrow">Subprojects</p>
-          <h2 id="subprojects-title">Current directions</h2>
-        </div>
-        <div class="project-list">
-          <article>
-            <h3>Synthetic Samples for Security Research</h3>
-            <p>
-              Privacy-preserving synthetic samples and scenario materials for testing
-              research designs, training analytical workflows, and studying sensitive
-              security problems without exposing operational data.
-            </p>
-          </article>
-          <article>
-            <h3>Generative Agents in Security Studies</h3>
-            <p>
-              Conceptual and experimental work on how generative agents can support
-              security studies by modeling strategic behavior, institutional settings,
-              information environments, and escalation dynamics.
-            </p>
-          </article>
-          <article>
-            <h3>Large Security Datasets and Computational Conflict Research</h3>
-            <p>
-              Work with large-scale datasets on conflict, cybersecurity, regimes,
-              and political risk to support reproducible security research and
-              AI-assisted empirical analysis.
-            </p>
-          </article>
-          <article>
-            <h3>European Research Consortium Building</h3>
-            <p>
-              Development of a European research network around AI-enabled security
-              studies, responsible experimentation, governance, and socio-technical
-              methods for future collaborative funding calls.
-            </p>
+            <a class="project-more" href="resources.html#tessaron">Read about Tessaron</a>
           </article>
         </div>
       </section>
@@ -220,10 +236,10 @@
                 Science, Faculty of Social Studies, Masaryk University, Czech Republic.
               </p>
               <p>
-                Researching and streamlining governance processes, especially in
-                cyberspace and cybersecurity, and securing them against subversive
-                means such as cognitive warfare through AI experiments, wargaming,
-                and simulations.
+                His research examines how governance works, particularly in
+                cyberspace and cybersecurity, and how it can be improved and
+                protected from subversion, including cognitive warfare.
+                His methods include AI experiments, wargaming, and simulations.
               </p>
               <p>
                 <a href="mailto:jkleiner@mail.muni.cz">jkleiner@mail.muni.cz</a>
@@ -320,7 +336,7 @@
           </article>
         </div>
         <div id="publications">
-          <p class="eyebrow">Publications</p>
+          <p class="eyebrow">Selected work</p>
           <h2>Publications</h2>
           <article class="publication-card">
             <p class="publication-meta">Article &middot; Global Policy &middot; 2026</p>
@@ -329,8 +345,9 @@
               Reflexive Polycentric Control
             </h3>
             <p>
-              A compact framework for analyzing how AI is governed, how AI
-              governs, and how regime types shape both feedback loops.
+              A framework for studying how AI is governed, how it is used in
+              governance, and how political regimes shape the feedback between
+              these processes.
             </p>
             <a
               class="publication-link"
@@ -344,8 +361,9 @@
             <p class="publication-meta">Article &middot; Democratization &middot; 2025</p>
             <h3>How political regimes affect national cybersecurity: the polity flux effect</h3>
             <p>
-              A cross-index study showing how regime stability and political transitions
-              shape national cybersecurity performance and risk.
+              A study comparing indices of political regimes and cybersecurity
+              to examine how regime stability and political transitions relate
+              to national cybersecurity performance and risk.
             </p>
             <a
               class="publication-link"
@@ -364,10 +382,10 @@
           <h2 id="contact-title">Work with AIRES Lab</h2>
         </div>
         <p>
-          For research collaboration, supervision, talks, workshops, or project
-          inquiries, contact the principal investigator directly at jkleiner@mail.muni.cz.
+          Contact Jan Kleiner about research collaboration, supervision, talks,
+          workshops, or project proposals.
         </p>
-        <a class="button primary" href="mailto:jkleiner@mail.muni.cz">Email J. Kleiner</a>
+        <a class="button primary" href="mailto:jkleiner@mail.muni.cz">Email Jan Kleiner</a>
       </section>
     </main>
 
@@ -384,3 +402,8 @@
     <script src="assets/js/main.js"></script>
   </body>
 </html>
+
+
+
+
+
